@@ -1,6 +1,7 @@
 Welcome to the MediaPlayer wiki!
 
 Here are all the commands currently supported.
+Currently, the MediaPLayer API is running on port 8081.
 
 <table>
 <tr>
