@@ -1,4 +1,9 @@
-<p>There are a few required packages that MediaPlayer uses</p>
+<h1>Clone the git repo</h1>
+There are no official release versions at the moment, so the code needs to be taken from the git repo.
+
+<h1>Install required packages</h1>
+
+<p>There are a few required packages that MediaPlayer uses. Install them in the same repository as the git repo</p>
 
 <h2>Node.js</h2>
 <p>First, <a href="https://nodejs.org/en/">node.js</a> must be installed. The install instructions vary per system.</p>
