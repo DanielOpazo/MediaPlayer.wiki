@@ -1,5 +1,7 @@
 <h1>Clone the git repo</h1>
-There are no official release versions at the moment, so the code needs to be taken from the git repo.
+<p>There are no official release versions at the moment, so the code needs to be taken from the git repo.
+To clone, use:</p>
+<p><strong>git checkout https://github.com/DanielOpazo/MediaPlayer.git</strong></p>
 
 <h1>Install required packages</h1>
 
