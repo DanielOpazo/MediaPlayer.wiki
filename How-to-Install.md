@@ -25,3 +25,6 @@ To clone, use:</p>
 <p>To install the package from NPM, use:</p>
 <p><strong>npm install fluent-ffmpeg</strong></p>
 
+<h1>Run the Server</h1>
+<p>run the server with:</p>
+<p><strong>nodejs appAPI.js</strong></p>
