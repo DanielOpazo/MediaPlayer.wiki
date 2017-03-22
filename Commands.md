@@ -3,7 +3,7 @@ Currently, the MediaPlayer API is running on port 8081.
 
 <table>
 <tr>
-<th>request</th><th>parameters</th><th>return</th><th>description</th><th>example</th>
+<th>request (HTTP GET)</th><th>parameters</th><th>return</th><th>description</th><th>example</th>
 </tr>
 <tr>
 <td><em>/browse</em></td><td><strong>dir</strong> - the path of the directory to browse</td><td>JSON object containing the directory listing. <a href="https://github.com/DanielOpazo/MediaPlayer/wiki/JSON-Schema#command-browse">Object Schema</a></td><td>browse a directory, and view only the media files and directories</td><td><em>/browse?dir=/home/username/Videos</em></td>
