@@ -27,7 +27,7 @@ Currently, the MediaPlayer API is running on port 8081.
 <td><em>/command/seek</em></td><td><strong>seconds</strong> - second to seek to in the file</td><td>none</td><td>play the video starting from the specified time</td><td><em>/command/seek?seconds=100</em></td>
 </tr>
 <tr>
-<td><em>/command/status</em></td><td>none</td><td>JSON object containing the VLC status. <a href="https://github.com/DanielOpazo/MediaPlayer/wiki/JSON-Schema#command-browse">Object Schema</a></td><td>get status object from vlc instance</td><td><em>/command/status</em></td>
+<td><em>/command/status</em></td><td>none</td><td>JSON object containing the VLC status. <a href="https://github.com/DanielOpazo/MediaPlayer/wiki/JSON-Schema#command-status">Object Schema</a></td><td>get status object from vlc instance</td><td><em>/command/status</em></td>
 </tr>
 <tr>
 <td><em>/command/stop</em></td><td>none</td><td>none</td><td>stop the currently playing media</td><td><em>/command/stop</em></td>
