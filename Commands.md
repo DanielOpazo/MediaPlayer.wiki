@@ -33,6 +33,9 @@ Currently, the MediaPlayer API is running on port 8081.
 <td><em>/command/stop</em></td><td>none</td><td>none</td><td>stop the currently playing media</td><td><em>/command/stop</em></td>
 </tr>
 <tr>
+<td><em>/command/volume</em></td><td><strong>val</strong> - volume level <0-512></td><td>none</td><td>set the VLC volume</td><td><em>/command/volume?val=400</em></td>
+</tr>
+<tr>
 <td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
