@@ -24,6 +24,7 @@ To clone, use:</p>
 <p><strong>sudo apt-get install ffmpeg</strong></p>
 <p>To install the package from NPM, use:</p>
 <p><strong>npm install fluent-ffmpeg</strong></p>
+<h2>async</h2>
 
 <h1>Run the Server</h1>
 <p>run the server with:</p>
